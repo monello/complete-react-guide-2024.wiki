@@ -20,5 +20,5 @@
 ### The `Rest`-operator: `...`
 * [Used during component props destructuring](https://github.com/monello/complete-react-guide-2024/commit/7bc74f4619b55bc521a8fe2a718b4fce05f16364)
 
-### The 'Spread`-operator: `...`
+### The `Spread`-operator: `...`
 * [Used to assign all the keys and values as props to a component](https://github.com/monello/complete-react-guide-2024/commit/7bc74f4619b55bc521a8fe2a718b4fce05f16364)
