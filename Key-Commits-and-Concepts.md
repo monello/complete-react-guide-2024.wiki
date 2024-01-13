@@ -9,6 +9,7 @@
 * [Another example](https://github.com/monello/complete-react-guide-2024/commit/369a7696f192e46405404918b0203fce35c489cb)
 * [Forwarding Props using the Rest- and Spread-operators](https://github.com/monello/complete-react-guide-2024/commit/7bc74f4619b55bc521a8fe2a718b4fce05f16364)
 * [Working with multiple Slots](https://github.com/monello/complete-react-guide-2024/commit/f711f85c519cc4c7fa5d54ec9ab11dc9af4eb730)
+* [Passing component-types as props / Setting component types dynamically](https://github.com/monello/complete-react-guide-2024/commit/be3084ecec3a2f609104bf8b632b64961c6037a1)
 
 ### State Management
 * [Basic use of the `useState` hook](https://github.com/monello/complete-react-guide-2024/commit/cdcbc275d2118060a0b8c2cf70444cb48a45e947)
