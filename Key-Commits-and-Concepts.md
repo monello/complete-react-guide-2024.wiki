@@ -1,7 +1,3 @@
-### Spread operator
-* [Spread props into a custom component](https://github.com/monello/complete-react-guide-2024/commit/d844852f4742ff66266c13a7346c70b442a24bac)
-
-
 ### Object Destructuring
 * [Destructuring incoming component props](https://github.com/monello/complete-react-guide-2024/commit/ec42b3e0a66c75358d7277d253dca99b4eaffab6)
 
@@ -21,4 +17,5 @@
 * [Used during component props destructuring](https://github.com/monello/complete-react-guide-2024/commit/7bc74f4619b55bc521a8fe2a718b4fce05f16364)
 
 ### The `Spread`-operator: `...`
+* [Spread props into a custom component](https://github.com/monello/complete-react-guide-2024/commit/d844852f4742ff66266c13a7346c70b442a24bac)
 * [Used to assign all the keys and values as props to a component](https://github.com/monello/complete-react-guide-2024/commit/7bc74f4619b55bc521a8fe2a718b4fce05f16364)
