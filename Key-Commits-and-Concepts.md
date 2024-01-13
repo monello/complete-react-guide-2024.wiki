@@ -2,7 +2,6 @@
 * [Destructuring incoming component props](https://github.com/monello/complete-react-guide-2024/commit/ec42b3e0a66c75358d7277d253dca99b4eaffab6)
 
 ### Component composition
-#### Implementing Comonent Composition
 * [Using the children built-in props](https://github.com/monello/complete-react-guide-2024/commit/8c92e2ce90c98b816c4c76a3238931d08423890e)
 * [Destructuring the chlidren prop](https://github.com/monello/complete-react-guide-2024/commit/2a52384bf03f162b3ef18e3def792874c711b96c)
 * [Re-using the component](https://github.com/monello/complete-react-guide-2024/commit/ecb27d156b1dd1a83d70d75edfbf1d40079ba128)
