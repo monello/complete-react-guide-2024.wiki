@@ -1,5 +1,6 @@
 ## Object Destructuring
 * [Destructuring incoming component props](https://github.com/monello/complete-react-guide-2024/commit/ec42b3e0a66c75358d7277d253dca99b4eaffab6)
+* [The Rest-operator](https://github.com/monello/complete-react-guide-2024/commit/507d43e4c1f13114f8ab71f8cb23542a5ce947a7)
 
 ## Component composition
 * [Using the children built-in props](https://github.com/monello/complete-react-guide-2024/commit/8c92e2ce90c98b816c4c76a3238931d08423890e)
