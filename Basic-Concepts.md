@@ -1,8 +1,3 @@
-
-
-
-
-
 ## The `Rest`-operator
 `{var1, var2, ...restOfProps}`
 * [Used during component props destructuring](https://github.com/monello/complete-react-guide-2024/commit/7bc74f4619b55bc521a8fe2a718b4fce05f16364)
