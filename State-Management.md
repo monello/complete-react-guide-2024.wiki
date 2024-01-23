@@ -9,3 +9,4 @@
 
 # Lifting State
 * [Manage state in the nearest parent-component](https://github.com/monello/complete-react-guide-2024/commit/554b70a9be3190d6f2c65c7418dd4c1045af1fc7)
+* [Another example/scenario for liftling state](554b70a9be3190d6f2c65c7418dd4c1045af1fc7)
