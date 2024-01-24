@@ -19,3 +19,4 @@ We ideally want to track as little as possible in State
 
 * [Deriving state from props](https://github.com/monello/complete-react-guide-2024/commit/f4e342ba070c1637d87a85371bfe4e656dbc4a86)
 * [Another example of reducing state and deriving it instead](https://github.com/monello/complete-react-guide-2024/commit/f92b42fa0b051bd2f6029774bcbd2a69b7c0dabd)
+* [Computing derived state from other derived state](https://github.com/monello/complete-react-guide-2024/commit/dbf99a727cb23d6e06da3c0171bf953fa7e29683)
