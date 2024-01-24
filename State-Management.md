@@ -9,6 +9,7 @@
 
 # Lifting State
 Make sure you are not tracking state using `useState()`, when it is not necessarry
+
 We ideally want to track as little as possible in State
 
 * [Manage state in the nearest parent-component](https://github.com/monello/complete-react-guide-2024/commit/554b70a9be3190d6f2c65c7418dd4c1045af1fc7)
