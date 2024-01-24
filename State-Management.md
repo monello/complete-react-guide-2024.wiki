@@ -12,6 +12,6 @@
 * [Another example/scenario for liftling state](https://github.com/monello/complete-react-guide-2024/commit/554b70a9be3190d6f2c65c7418dd4c1045af1fc7)
 * [Prefer computed values and avoid unnecessary state management](https://github.com/monello/complete-react-guide-2024/commit/309349231ed1218c67e573187c4c0154b8b8f60b)
 
-# Reduce State Management
+# Reducing State Management
 * [Deriving state from props](https://github.com/monello/complete-react-guide-2024/commit/f4e342ba070c1637d87a85371bfe4e656dbc4a86)
 * [Another example of reducing state and deriving it instead](https://github.com/monello/complete-react-guide-2024/commit/f92b42fa0b051bd2f6029774bcbd2a69b7c0dabd)
