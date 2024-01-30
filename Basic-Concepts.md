@@ -15,3 +15,4 @@
 
 ## Deep copy complex values: References, Objects - non-primitives
 * [Deep copy multi-dimensional arrays](https://github.com/monello/complete-react-guide-2024/commit/f45ed26345617100545c017e0f8f1f08a57119d9)
+* [Another example of deep copying and multidimentional array](https://github.com/monello/complete-react-guide-2024/commit/a8ca2359f238d5958ca02c7cffe5e70aa6519d57)
