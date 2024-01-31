@@ -9,3 +9,4 @@
 * [creating a abel and input](https://github.com/monello/complete-react-guide-2024/commit/873d0ad71a90c17f197558cfe3e95f3da927a2ec)
 * [Setting styles dynamically](https://github.com/monello/complete-react-guide-2024/commit/a657038e8ac3f2d145d7b4707253e6b6346e6eae)
 * [More dynamic styles - with boolean-problem](https://github.com/monello/complete-react-guide-2024/commit/e0823f92bd8175e0decae39ed907ec025f3b7a9a)
+* [Deep dive: Solving boolean-props issue with Transient Props](https://github.com/monello/complete-react-guide-2024/commit/bb5622e83949f2bce23c5b9ea3042436b84189f7)
