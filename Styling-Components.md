@@ -6,5 +6,6 @@
 # Styled Components
 
 * [Example of a styled div](https://github.com/monello/complete-react-guide-2024/commit/aca3478b1178c10083022be7de767473d24aa3d9)
-* [label and input](https://github.com/monello/complete-react-guide-2024/commit/873d0ad71a90c17f197558cfe3e95f3da927a2ec)
+* [creating a abel and input](https://github.com/monello/complete-react-guide-2024/commit/873d0ad71a90c17f197558cfe3e95f3da927a2ec)
 * [Setting styles dynamically](https://github.com/monello/complete-react-guide-2024/commit/a657038e8ac3f2d145d7b4707253e6b6346e6eae)
+* [More dynamic styles - with boolean-problem](https://github.com/monello/complete-react-guide-2024/commit/e0823f92bd8175e0decae39ed907ec025f3b7a9a)
