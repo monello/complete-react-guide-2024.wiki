@@ -13,7 +13,7 @@
 * [Used to assign all the keys and values as props to a component](https://github.com/monello/complete-react-guide-2024/commit/7bc74f4619b55bc521a8fe2a718b4fce05f16364)
 * [Using the spread-operator to deep-copy multi-dimensional array](https://github.com/monello/complete-react-guide-2024/commit/f45ed26345617100545c017e0f8f1f08a57119d9)
 
-Cool destructuring trick, to get a copy of an object excluding ceratin props:
+Cool destructuring trick, to get a copy of an object excluding certain props:
 ```typescript
 const someObject = {
   propOne: 'value one',
