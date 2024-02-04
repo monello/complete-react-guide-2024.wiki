@@ -17,3 +17,4 @@
 * https://tailwindcss.com/
 * [Tailwind Install Steps with Vite](https://tailwindcss.com/docs/guides/vite)
 * [Example of styling a header](https://github.com/monello/complete-react-guide-2024/commit/31fe73acef67afef3d9049bb58915ae9f5893fda)
+* [Mixing tailwind and normal CSS](https://github.com/monello/complete-react-guide-2024/commit/f4fa80b84126156769a364255ffb513a1a52196c)
