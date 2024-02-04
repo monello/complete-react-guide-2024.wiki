@@ -21,3 +21,4 @@
 * [Registering a custom font with Tailwind](https://github.com/monello/complete-react-guide-2024/commit/aa091e9bfc0f51bb64ed9709268a3f896e9d33f3)
 * [Another example of registering a font with Tailwind](https://github.com/monello/complete-react-guide-2024/commit/d85eff22f2d0c03951b9bb3471771fbb3ac65de6)
 * [Responsive design, media-queries with Tailwind](https://github.com/monello/complete-react-guide-2024/commit/c597787607775442c42122c0b9ffeaecbf534593)
+* [Pseudo classes eg. hover style](https://github.com/monello/complete-react-guide-2024/commit/df25bba647c52e41a4e8ecce06d2e3d779151c6e)
