@@ -20,3 +20,4 @@
 * [Mixing tailwind and normal CSS](https://github.com/monello/complete-react-guide-2024/commit/f4fa80b84126156769a364255ffb513a1a52196c)
 * [Registering a custom font with Tailwind](https://github.com/monello/complete-react-guide-2024/commit/aa091e9bfc0f51bb64ed9709268a3f896e9d33f3)
 * [Another example of registering a font with Tailwind](https://github.com/monello/complete-react-guide-2024/commit/d85eff22f2d0c03951b9bb3471771fbb3ac65de6)
+* [Responsive design, media-queries with Tailwind](https://github.com/monello/complete-react-guide-2024/commit/c597787607775442c42122c0b9ffeaecbf534593)
