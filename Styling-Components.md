@@ -12,3 +12,6 @@
 * [Deep dive: Solving boolean-props issue with Transient Props](https://github.com/monello/complete-react-guide-2024/commit/bb5622e83949f2bce23c5b9ea3042436b84189f7)
 * [Applying Nested Rules & Media Queries](https://github.com/monello/complete-react-guide-2024/commit/b2708ea17e07e5b6847dfc6d81a3bbbaf8242c20)
 * [Refactoring a styled component to its own component file](https://github.com/monello/complete-react-guide-2024/commit/fff3e843b3b528edd38b6edd34eb41a9ee0c6c67)
+
+# Tailwind CSS
+* https://tailwindcss.com/
