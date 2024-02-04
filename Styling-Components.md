@@ -15,3 +15,4 @@
 
 # Tailwind CSS
 * https://tailwindcss.com/
+* [Tailwind Install Steps with Vite](https://tailwindcss.com/docs/guides/vite)
