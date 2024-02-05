@@ -5,6 +5,7 @@
 # Re-using a component
 * [Re-using the component](https://github.com/monello/complete-react-guide-2024/commit/ecb27d156b1dd1a83d70d75edfbf1d40079ba128)
 * [Another example](https://github.com/monello/complete-react-guide-2024/commit/369a7696f192e46405404918b0203fce35c489cb)
+* [Another example](https://github.com/monello/complete-react-guide-2024/commit/0e1be6fb41bed08b7763f13a0f14c1334687c122)
 
 # Passing props
 * [Passing component-types as props / Setting component types dynamically](https://github.com/monello/complete-react-guide-2024/commit/be3084ecec3a2f609104bf8b632b64961c6037a1)
