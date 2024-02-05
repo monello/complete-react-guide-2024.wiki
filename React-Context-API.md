@@ -10,3 +10,4 @@ A way to better manage application state and redcue prop-drilling, but not as co
 * [Basic example of using context in a child component and eliminating some prop-drilling](https://github.com/monello/complete-react-guide-2024/commit/922ba597a8f2289d0d9385e371c691f050f45e20)
 
 ## Step 3: Hooking up Context with State
+* [Linking state and state-updating functions to context](https://github.com/monello/complete-react-guide-2024/commit/6b13da091a42795959d7ab661b493c81c4e3303a#diff-d274a54187c91ba0f532df2a9e194e27ab50e988f5e4c33f5a7893918320c661R74)
