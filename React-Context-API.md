@@ -7,4 +7,4 @@ A way to better manage application state and redcue prop-drilling, but not as co
   * [Don't forget the default value](https://github.com/monello/complete-react-guide-2024/commit/91e48f2cc14f656fa8d2cef4f1541fada803f244)
 
 ## Consuming Context in a child component
-* [Basic example of using context in a child component en eliminating some prop-drilling](https://github.com/monello/complete-react-guide-2024/commit/922ba597a8f2289d0d9385e371c691f050f45e20)
+* [Basic example of using context in a child component and eliminating some prop-drilling](https://github.com/monello/complete-react-guide-2024/commit/922ba597a8f2289d0d9385e371c691f050f45e20)
