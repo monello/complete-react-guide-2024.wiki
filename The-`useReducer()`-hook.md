@@ -1,0 +1,1 @@
+* [Example setup of a new reducer](https://github.com/monello/complete-react-guide-2024/commit/02a7e1852a417bdd4e9b0b1bdfaad9bd540dde08)
